@@ -2,7 +2,7 @@
 
 A personal shop for pre-loved items, built with plain HTML, CSS and JavaScript. There is no framework and no build step. The listings live in a Google Sheet, and buyers reach out through Messenger.
 
-- **Version:** v0.1.4 (updated 1 December 2026)
+- **Version:** v0.1.5 (1 December 2026)
 - **Name:** "AJR Pre-Loved Finds", for now. To change it, edit `index.html` (the `<title>` and the brand link: `aria-label` and `.brand-name`) and this README.
 
 ## What's on the page
@@ -28,7 +28,7 @@ assets/
   favicon-96x96.png, apple-touch-icon.png   Sharper PNG copies of the tab icon (browsers, iPhone home screen)
   og-image.png      Link-preview picture (1200 x 630) shown by Facebook and Messenger
   placeholder.svg   Shown for items with no photo
-  items/            Item photos (the sample-*.jpg files are stand-ins: delete them)
+  items/            Item photos
 ```
 
 ## Run it locally
@@ -63,7 +63,7 @@ Row 1 is the header. Keep these column names exactly (any order, extra columns a
 
 1. In Google Sheets, create a blank spreadsheet and choose **File → Import → Upload**, then pick the file.
 2. Choose **Replace spreadsheet** and **Import data**.
-3. Rename the file "AJR Pre-Loved Finds" and delete the sample rows when you add your own.
+3. Rename the file "AJR Pre-Loved Finds" and replace the sample rows with your own.
 
 ### Connect the sheet
 
@@ -112,7 +112,7 @@ Everything you may want to change is in the `CONFIG` block at the top of `script
 - [ ] Confirm the Messenger username in `script.js`
 - [ ] Write the intro paragraph in your own words
 - [ ] Decide how deals work (payment, meetup spots, shipping) and update "How it works"
-- [ ] Replace the sample rows in `data/items.csv` and the sheet, and delete `assets/items/sample-*.jpg`
+- [x] Sample rows removed from the sheet and `data/items.csv`, sample photos deleted
 - [x] Google Sheet created, published and linked in `script.js`
 - [x] Share-preview tags added in v0.1.4 (check the preview in the Facebook Sharing Debugger after each deploy)
 - [x] GitHub repo and Cloudflare Pages project created
@@ -124,7 +124,8 @@ Same as your other sites: push to the `main` branch of a GitHub repo and let Clo
 
 ## Release history
 
-- **v0.1.4 (2026-11-28):** Link-preview tags (Open Graph and Twitter card), a canonical link and a 1200 x 630 share image, so Messenger and Facebook show a picture and the shop name. Added 96 x 96 and 180 x 180 PNG icons. The Inquire button now says the message is copied.
+- **v0.1.5 (2026-12-01):** The Inquire button now says the message is copied for you, and the two pop-up buttons are the same width and height. Added 96 x 96 and 180 x 180 PNG icons (browser tab and iPhone home screen). Sample rows and sample photos removed from the saved copy (`data/items.csv`).
+- **v0.1.4 (2026-11-28):** Link-preview tags (Open Graph and Twitter card), a canonical link and a 1200 x 630 share image, so Messenger and Facebook show a picture and the shop name. The live sheet link was added to `script.js`.
 - **v0.1.3 (2026-11-27):** The 11 real item photos were shrunk from 23.3 MB to 1.4 MB and their GPS and camera data removed (same file names, so the CSV is unchanged). Added the photo and location guidance above.
 - **v0.1.2 (2026-11-27):** First real listings (the JJK Banpresto figures and the Gundam Barbatos kit) and the intro wording, by Anthony.
 - **v0.1.1 (2026-11-27):** Shop name set to "AJR Pre-Loved Finds". The header now wraps cleanly on narrow phones. Added the Google Sheets starter file.
