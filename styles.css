@@ -440,7 +440,8 @@ a { color: inherit; }
 }
 
 .sold h2,
-.how h2 {
+.how h2,
+.maker h2 {
   margin-bottom: 1.5rem;
   font-size: clamp(1.75rem, 4vw, 2.5rem);
   font-weight: 800;
@@ -455,8 +456,25 @@ a { color: inherit; }
 
 /* ---- How it works ---- */
 .how {
+  padding: clamp(2rem, 6vw, 3.5rem) 0;
+  border-top: 2px solid var(--ink);
+}
+
+/* ---- Who's behind this shop ---- */
+.maker {
+  display: grid;
+  justify-items: start;
+  gap: 1.25rem;
   padding: clamp(2rem, 6vw, 3.5rem) 0 clamp(3rem, 8vw, 5rem);
   border-top: 2px solid var(--ink);
+}
+
+.maker h2 { margin-bottom: 0; }
+
+.maker p {
+  max-width: 56ch;
+  font-size: clamp(1.0625rem, 2vw, 1.1875rem);
+  line-height: 1.55;
 }
 
 .steps {

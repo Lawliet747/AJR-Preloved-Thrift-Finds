@@ -2,7 +2,7 @@
 
 A personal shop for pre-loved items, built with plain HTML, CSS and JavaScript. There is no framework and no build step. The listings live in a Google Sheet, and buyers reach out through Messenger.
 
-- **Version:** v0.1.5 (1 December 2026)
+- **Version:** v0.1.6 (1 December 2026)
 - **Name:** "AJR Pre-Loved Finds", for now. To change it, edit `index.html` (the `<title>` and the brand link: `aria-label` and `.brand-name`) and this README.
 
 ## What's on the page
@@ -15,6 +15,7 @@ A personal shop for pre-loved items, built with plain HTML, CSS and JavaScript. 
 | Item pop-up | All photos, price, condition, description, an **Inquire on Messenger** button and a link you can copy and share |
 | Found a new home | Sold items, with a SOLD stamp |
 | How it works | Three short steps for buyers |
+| Who's behind this shop | A short intro to Anthony and a link to his portfolio, AJR Dev Log |
 
 ## Files
 
@@ -124,6 +125,7 @@ Same as your other sites: push to the `main` branch of a GitHub repo and let Clo
 
 ## Release history
 
+- **v0.1.6 (2026-12-01):** New "Who's behind this shop" section after "How it works", with a short intro and a link to the AJR Dev Log portfolio (opens in a new tab). No new scripts or outside resources, so the security policy is unchanged.
 - **v0.1.5 (2026-12-01):** The Inquire button now says the message is copied for you, and the two pop-up buttons are the same width and height. Added 96 x 96 and 180 x 180 PNG icons (browser tab and iPhone home screen). Sample rows and sample photos removed from the saved copy (`data/items.csv`).
 - **v0.1.4 (2026-11-28):** Link-preview tags (Open Graph and Twitter card), a canonical link and a 1200 x 630 share image, so Messenger and Facebook show a picture and the shop name. The live sheet link was added to `script.js`.
 - **v0.1.3 (2026-11-27):** The 11 real item photos were shrunk from 23.3 MB to 1.4 MB and their GPS and camera data removed (same file names, so the CSV is unchanged). Added the photo and location guidance above.
