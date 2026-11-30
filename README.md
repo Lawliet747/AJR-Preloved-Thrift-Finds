@@ -97,7 +97,7 @@ If all three fail, the page asks visitors to message you instead of showing a bl
 
 ## Messenger
 
-The Inquire button opens `https://m.me/<your username>` with a ready-made message ("Hi! Is the "Denim jacket" (A001, ₱650) still available?"). Messenger does not always fill the box from a link, so the button also copies the message and tells the visitor to paste it if the box is empty. Set your username with `messengerUser` in `script.js`.
+The Inquire button opens `https://m.me/<your username>` with a ready-made message ("Hi! Is the "Denim jacket" (A001, ₱650) still available?"). Messenger does not always fill the box from a link, so the button also copies the message, says so on the button ("Message is copied for you: paste it in the chat") and reminds the visitor to paste it if the box is empty. Tested on phone and desktop: the app opens your chat and the copied message is ready to paste. Set your username with `messengerUser` in `script.js`.
 
 ## Settings
 
@@ -124,7 +124,7 @@ Same as your other sites: push to the `main` branch of a GitHub repo and let Clo
 
 ## Release history
 
-- **v0.1.4 (2026-11-28):** Link-preview tags (Open Graph and Twitter card), a canonical link and a 1200 x 630 share image, so Messenger and Facebook show a picture and the shop name. Added 96 x 96 and 180 x 180 PNG icons.
+- **v0.1.4 (2026-11-28):** Link-preview tags (Open Graph and Twitter card), a canonical link and a 1200 x 630 share image, so Messenger and Facebook show a picture and the shop name. Added 96 x 96 and 180 x 180 PNG icons. The Inquire button now says the message is copied.
 - **v0.1.3 (2026-11-27):** The 11 real item photos were shrunk from 23.3 MB to 1.4 MB and their GPS and camera data removed (same file names, so the CSV is unchanged). Added the photo and location guidance above.
 - **v0.1.2 (2026-11-27):** First real listings (the JJK Banpresto figures and the Gundam Barbatos kit) and the intro wording, by Anthony.
 - **v0.1.1 (2026-11-27):** Shop name set to "AJR Pre-Loved Finds". The header now wraps cleanly on narrow phones. Added the Google Sheets starter file.

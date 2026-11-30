@@ -123,6 +123,11 @@ a { color: inherit; }
   transition: background-color 160ms ease;
 }
 
+/* Button with a small second line (the Inquire button says the message is copied) */
+.btn--stack { flex-direction: column; gap: 0.15rem; line-height: 1.2; }
+.btn-main { font-weight: 800; }
+.btn-sub { font-size: 0.8125rem; font-weight: 600; opacity: 0.8; }
+
 .btn--primary { background: var(--sticker); }
 .btn--primary:hover { background: var(--sticker-hover); }
 .btn--ghost:hover { background: rgba(21, 32, 43, 0.08); }
