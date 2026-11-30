@@ -441,7 +441,12 @@
       dActions.append(el("p", "dialog-note", "This item has found a new home."));
     } else {
       const message = inquiryText(item);
-      const inquire = el("a", "btn btn--primary", item.status === "reserved" ? "Ask to be next in line" : "Inquire on Messenger");
+      const inquire = el("a", "btn btn--primary btn--stack");
+      inquire.append(el("span", "btn-main", item.status === "reserved" ? "Ask to be next in line" : "Inquire on Messenger"));
+      // Only promise the copy where the browser can actually do it
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        inquire.append(el("span", "btn-sub", "Message is copied for you: paste it in the chat"));
+      }
       inquire.href = `${messengerBase}?text=${encodeURIComponent(message)}`;
       inquire.target = "_blank";
       inquire.rel = "noopener noreferrer";
@@ -449,7 +454,7 @@
       inquire.addEventListener("click", () => {
         copyText(message).then((copied) => {
           dHint.textContent = copied
-            ? "Message copied. If Messenger opens with an empty box, paste it there."
+            ? "Message copied. Paste it in the chat with me if the box is empty."
             : "";
         });
       });
